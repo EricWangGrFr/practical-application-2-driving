@@ -1,7 +1,3 @@
-Here’s a short README summary for your GitHub in that same clear, structured style—adapted to your used car pricing analysis project:
-
----
-
 # Used Car Price Analysis
 
 **Project Overview**
@@ -50,7 +46,3 @@ This analysis helps dealerships improve **purchase decisions**, **pricing strate
 
 **Data Source:**
 Berkley Engineering
-
----
-
-Let me know if you'd like a shorter version, or one formatted for a Jupyter Notebook introduction or project portfolio!

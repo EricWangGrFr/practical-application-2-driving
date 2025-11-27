@@ -12,9 +12,8 @@ This project investigates the key factors that drive the price of used cars in t
 * Newer cars with lower mileage consistently sell at significantly higher prices.
 * Depreciation accelerates after a vehicle reaches around **10 years of age** or **120,000 miles**.
 
-**2. Vehicle Type and Condition**
+**2. Condition**
 
-* **SUVs, trucks, and luxury sedans** hold much higher value than compact cars.
 * Cars listed in **excellent or like-new condition** sell for substantially more than those rated fair or salvage.
 
 **3. Title Status and Transmission**
@@ -28,7 +27,7 @@ This project investigates the key factors that drive the price of used cars in t
 
 | Recommendation                                                 | Reasoning                                        |
 | -------------------------------------------------------------- | ------------------------------------------------ |
-| Prioritize late-model SUVs, trucks, and well-maintained sedans | Highest resale potential and strong buyer demand |
+| Prioritize late-model and well-maintained type cars            | Highest resale potential and strong buyer demand |
 | Avoid high-mileage, older, salvage-title vehicles              | Low resale value and slower inventory turnover   |
 | Highlight condition, mileage, and title status in listings     | These strongly influence buyer decision-making   |
 
